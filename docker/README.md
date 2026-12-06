@@ -55,7 +55,7 @@ docker run -d \
   -e WEB_PASSWORD=your-login-password \
   -e ABV_MAX_BODY_SIZE=104857600 \
   -v ~/.antigravity_tools:/root/.antigravity_tools \
-  lbjlaq/antigravity-manager:latest
+  azmedia2006/antigravity-manager-v2:latest
 ```
 
 > [!TIP]
@@ -65,7 +65,7 @@ docker run -d \
 > 若需使用最新的 Beta 預發布特性，請拉取對應的 Beta 版本 Tag（預發布版本獨立構建發布，不會覆蓋 `latest` 穩定版標籤）：
 > ```bash
 > # 拉取指定 Beta 預發布版本
-> docker pull lbjlaq/antigravity-manager:v4.8.2-beta.0
+> docker pull azmedia2006/antigravity-manager-v2:v4.8.2-beta.0
 > 
 > # 運行 Beta 容器 (推薦加 --init)
 > docker run -d --name antigravity-manager-beta \
@@ -75,9 +75,9 @@ docker run -d \
 >   -e WEB_PASSWORD=your-login-password \
 >   -e ABV_MAX_BODY_SIZE=104857600 \
 >   -v ~/.antigravity_tools:/root/.antigravity_tools \
->   lbjlaq/antigravity-manager:v4.8.2-beta.0
+>   azmedia2006/antigravity-manager-v2:v4.8.2-beta.0
 > ```
-> 完整版本標籤請查看 [Docker Hub Tags](https://hub.docker.com/r/lbjlaq/antigravity-manager/tags)。若需直接運行未發版 Tag 的當前最新 `beta` 分支源碼，可在本地構建：`docker build -t lbjlaq/antigravity-manager:beta -f docker/Dockerfile .`。
+> 完整版本標籤請查看 [GitHub Releases](https://github.com/azmedia2006/Antigravity-Manager-V2/releases)。若需直接運行未發版 Tag 的當前最新 `beta` 分支源碼，可在本地構建：`docker build -t azmedia2006/antigravity-manager-v2:beta -f docker/Dockerfile .`。
 
 #### 🔐 鑒權邏輯 (Security Scenarios)
 *   **場景 A：僅設置了 `API_KEY`**
@@ -164,8 +164,8 @@ docker build --build-arg USE_MIRROR=true -t antigravity-manager:latest -f docker
 若要推送至你的倉庫：
 ```bash
 # 打上版本標籤並推送
-docker tag antigravity-manager:latest lbjlaq/antigravity-manager:latest
-docker tag antigravity-manager:latest lbjlaq/antigravity-manager:4.3.0
-docker push lbjlaq/antigravity-manager:latest
-docker push lbjlaq/antigravity-manager:4.3.0
+docker tag antigravity-manager:latest azmedia2006/antigravity-manager-v2:latest
+docker tag antigravity-manager:latest azmedia2006/antigravity-manager-v2:4.3.0
+docker push azmedia2006/antigravity-manager-v2:latest
+docker push azmedia2006/antigravity-manager-v2:4.3.0
 ```
