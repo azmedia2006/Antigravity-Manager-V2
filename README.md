@@ -23,6 +23,7 @@
   </p>
 
   <p>
+    <a href="#-live-demo--giao-di%E1%BB%87n-th%E1%BB%B1c-t%E1%BA%BF">Live Demo</a> •
     <a href="#-detailed-feature-matrix">Features</a> •
     <a href="#-gui-overview">GUI Overview</a> •
     <a href="#%EF%B8%8F-architecture">Architecture</a> •
@@ -41,6 +42,13 @@
 **Antigravity Tools** is an all-in-one desktop application designed for developers and AI enthusiasts. It perfectly combines multi-account management, protocol conversion, and smart request scheduling to provide you with a stable, high-speed, and low-cost **Local AI Relay Station**.
 
 By leveraging this app, you can transform common Web Sessions (Google/Anthropic) into standardized API interfaces, completely eliminating the protocol gap between different providers.
+
+## 🔥 Live Demo / Giao diện thực tế
+
+<div align="center">
+  <img src="assets/demo/live-demo.jpg" alt="Antigravity Manager Live Demo" width="100%" />
+  <p><em>Real-world multi-account management console — live quota tracking for <strong>Gemini 5H / Weekly</strong> &amp; <strong>Claude 5H / Weekly</strong>, <strong>PRO</strong> &amp; <strong>Neon / Carbon</strong> tags, one-click warmup/refresh controls, and native <strong>Vietnamese UI (Tiếng Việt)</strong>.</em></p>
+</div>
 
 ## 📦 Editions & Quick Download
 

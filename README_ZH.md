@@ -23,6 +23,7 @@
   </p>
 
   <p>
+    <a href="#-live-demo--实机演示-giao-diện-thực-tế">实机演示</a> • 
     <a href="#-深度功能解析-detailed-features">核心功能</a> • 
     <a href="#-界面导览-gui-overview">界面导览</a> • 
     <a href="#-技术架构-architecture">技术架构</a> • 
@@ -41,6 +42,13 @@
 **Antigravity Tools** 是一个专为开发者和 AI 爱好者设计的全功能桌面应用。它将多账号管理、协议转换和智能请求调度完美结合，为您提供一个稳定、极速且成本低廉的 **本地 AI 中转站**。
 
 通过本应用，您可以将常见的 Web 端 Session (Google/Anthropic) 转化为标准化的 API 接口，消除不同厂商间的协议鸿沟。
+
+## 🔥 Live Demo / 实机演示 (Giao diện thực tế)
+
+<div align="center">
+  <img src="assets/demo/live-demo.jpg" alt="Antigravity Manager Live Demo" width="100%" />
+  <p><em>真实多账号矩阵管理实拍 —— 实时监控 <strong>Gemini 5H / Weekly</strong> 与 <strong>Claude 5H / Weekly</strong> 双池配额、<strong>PRO</strong> 与 <strong>Neon / Carbon</strong> 标签体系、一键预热/刷新控制及原生 <strong>越南语界面 (Vietnamese UI / Tiếng Việt)</strong> 支持。</em></p>
+</div>
 
 ## 📦 版本选型与一键下载
 
