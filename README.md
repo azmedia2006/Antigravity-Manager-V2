@@ -7,24 +7,20 @@
   <p>Multi-platform automation & multi-account matrix dispatch console</p>
 
   <p>
-    <a href="https://github.com/lbjlaq/Antigravity-Manager/releases">
-      <img src="https://img.shields.io/github/v/release/lbjlaq/Antigravity-Manager?color=blue&style=flat-square" alt="GitHub release">
+    <a href="https://github.com/azmedia2006/Antigravity-Manager-V2/releases">
+      <img src="https://img.shields.io/github/v/release/azmedia2006/Antigravity-Manager-V2?color=blue&style=flat-square" alt="GitHub release">
     </a>
-    <a href="https://github.com/lbjlaq/Antigravity-Manager">
+    <a href="https://github.com/azmedia2006/Antigravity-Manager-V2">
       <img src="https://img.shields.io/badge/Version-5.0.4-blue?style=flat-square" alt="Version">
     </a>
     <img src="https://img.shields.io/badge/Tauri-v2-orange?style=flat-square" alt="Tauri">
     <img src="https://img.shields.io/badge/Backend-Rust-red?style=flat-square" alt="Rust">
     <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square" alt="React">
-    <a href="https://github.com/sponsors/lbjlaq">
-      <img src="https://img.shields.io/github/sponsors/lbjlaq?style=flat-square&logo=githubsponsors&logoColor=white&color=ea4aaa&label=Sponsor" alt="GitHub Sponsors">
+    <a href="#-sponsor--donate-%E1%BB%A7ng-h%E1%BB%99">
+      <img src="https://img.shields.io/badge/Sponsor-Donate-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white" alt="Donate">
     </a>
     <img src="https://img.shields.io/badge/License-CC--BY--NC--SA--4.0-lightgrey?style=flat-square" alt="License">
   </p>
-
-  <a href="https://trendshift.io/repositories/18224?utm_source=repository-badge&utm_medium=badge&utm_campaign=badge-repository-18224" target="_blank" rel="noopener noreferrer">
-    <img src="https://trendshift.io/api/badge/repositories/18224" alt="lbjlaq/Antigravity-Manager | Trendshift" width="250" height="55"/>
-  </a>
 
   <p>
     <a href="#-detailed-feature-matrix">Features</a> •
@@ -52,45 +48,46 @@ Choose the channel that best fits your workflow (both editions share `~/.antigra
 
 | Edition / Channel | Positioning | Best For | Direct Download / Homebrew |
 | :--- | :--- | :--- | :--- |
-| **🚀 Antigravity Tools (Stable)** | Full AI protocol proxy &amp; relay gateway (`main`) | Local OpenAI / Anthropic Claude / Gemini API conversion, Docker &amp; headless deployment | **[Download Latest](https://github.com/lbjlaq/Antigravity-Manager/releases/latest)** · `brew install --cask antigravity-tools` |
-| **🧪 Antigravity Tools (Beta Preview)** | Early-access preview builds (`beta`) | Testing upcoming model routing &amp; protocol adaptations | **[Download Preview](https://github.com/lbjlaq/Antigravity-Manager/releases/tag/preview)** |
-| **⚡ Antigravity Manager (Zero-Proxy)** | Lightweight native 4-host switcher, dual-pool quota monitor, local SQLite telemetry &amp; `am` CLI ([`antigravity-manager`](https://github.com/lbjlaq/Antigravity-Manager/tree/antigravity-manager)) | Seamless account switching &amp; quota monitoring without running a local proxy | **[Download Manager](https://github.com/lbjlaq/Antigravity-Manager/releases/tag/antigravity-manager)** · `brew install --cask antigravity-manager` |
+| **🚀 Antigravity Tools (Stable)** | Full AI protocol proxy &amp; relay gateway (`main`) | Local OpenAI / Anthropic Claude / Gemini API conversion, Docker &amp; headless deployment | **[Download Latest](https://github.com/azmedia2006/Antigravity-Manager-V2/releases/latest)** · `brew install --cask antigravity-tools` |
+| **🧪 Antigravity Tools (Beta Preview)** | Early-access preview builds (`beta`) | Testing upcoming model routing &amp; protocol adaptations | **[Download Preview](https://github.com/azmedia2006/Antigravity-Manager-V2/releases/tag/preview)** |
+| **⚡ Antigravity Manager (Zero-Proxy)** | Lightweight native 4-host switcher, dual-pool quota monitor, local SQLite telemetry &amp; `am` CLI ([`antigravity-manager`](https://github.com/azmedia2006/Antigravity-Manager-V2/tree/antigravity-manager)) | Seamless account switching &amp; quota monitoring without running a local proxy | **[Download Manager](https://github.com/azmedia2006/Antigravity-Manager-V2/releases/tag/antigravity-manager)** · `brew install --cask antigravity-manager` |
 
-> First time using Homebrew? Run `brew tap lbjlaq/antigravity-manager https://github.com/lbjlaq/Antigravity-Manager` once, then install either cask above.
+> First time using Homebrew? Run `brew tap azmedia2006/antigravity-manager-v2 https://github.com/azmedia2006/Antigravity-Manager-V2` once, then install either cask above.
 
-## 💖 Sponsors
+## 💖 Sponsor / Donate (Ủng hộ)
 
-| Sponsor | Description |
-| :---: | :--- |
-| <img src="docs/images/packycode_logo.png" width="200" alt="PackyCode Logo"> | Thanks to **PackyCode** for sponsoring this project! PackyCode is a reliable and efficient API relay service provider, offering relays for various services such as Claude Code, Codex, and Gemini. PackyCode provides a special offer for users of this project: Register using [this link](https://www.packyapi.com/register?aff=Ctrler) and enter the **"Ctrler"** coupon code when topping up to enjoy a **10% discount**. |
-| <img src="docs/images/APIKEYFUN.png" width="200" alt="APIKEYFUN Logo"> | Thanks to **APIKEY.FUN** for sponsoring this project! APIKEY.FUN is a professional enterprise-grade AI relay station, dedicated to providing stable, efficient, and low-cost AI model API access services for enterprise and individual developers. The platform supports mainstream popular models such as Claude, OpenAI, and Gemini, with prices as low as 7% of the official original price. Register through [this exclusive link](https://apikey.fan/register?aff=AntManager) for this project to enjoy an exclusive offer of up to **permanent 5% off on top-ups**. |
-| <img src="docs/images/claudeapilogo.png" width="200" alt="Claude API Logo"> | Thanks to **Claude API** for supporting this project! claudeapi.com is a **Claude API** relay station built on **official and AWS channels**, focused exclusively on Claude, delivering high stability and low latency with full support for Claude Code. Exclusive offer: register via this [exclusive link](https://console.claudeapi.com/register?source=antigravity) to get **free trial credits — zero setup, get started instantly**; enjoy an extra **5% off** when you top up (Contact Support). |
-| <img src="docs/images/AICodeMirror.jpg" width="200" alt="AICodeMirror Logo"> | Thanks to **AICodeMirror** for sponsoring this project! AICodeMirror provides official high-stability relay services for Claude Code / Codex / Gemini CLI, supporting enterprise-grade concurrency, fast invoicing, and 24/7 dedicated technical support. Claude Code / Codex / Gemini official channels at 38% / 2% / 9% of original price, with extra discounts on top-ups! AICodeMirror offers special benefits for Antigravity-Manager users: register via [this link](https://aicodemirror.ai/register?invitecode=MV5XUM) to enjoy 20% off your first top-up, and enterprise customers can get up to 25% off! |
-| <a href="https://proxylane.dev/go/ag-gh"><img src="docs/images/proxylane_logo.png" width="200" alt="ProxyLane Logo"></a> | Thanks to **ProxyLane** for sponsoring this project! ProxyLane is the recommended proxy partner for the built-in **Proxy Pool**: dedicated static residential (ISP) IPs and rotating residential proxies over HTTP and SOCKS5, so every Antigravity account can run on its own home IP. Static IPs start at $4.90 per IP per month with unlimited traffic; pay by card, PayPal or USDT. Exclusive offer for Antigravity Tools users: register via [this link](https://proxylane.dev/go/ag-gh) and enter the **"ANTIGRAVITY20"** promo code to get **20% off**. Setup guide: [Proxy Pool: one static IP per account](#-proxy-pool-one-static-ip-per-account). |
+If you find this project helpful, feel free to support ongoing development via the QR codes below:
 
-### ☕ Support
-
-If you find this project helpful, feel free to support ongoing development via [GitHub Sponsors](https://github.com/sponsors/lbjlaq) or Buy Me a Coffee! Want your GitHub avatar or logo featured in this README? Choose the **README Backer ($25/mo)** or **Silver Sponsor ($150/mo)** tier on GitHub Sponsors.
-
-<p align="center">
-  <a href="https://github.com/sponsors/lbjlaq" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" height="48" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.buymeacoffee.com/Ctrler" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-green.png" alt="Buy Me A Coffee" height="48" />
-  </a>
-</p>
-
-| Alipay | WeChat Pay | Buy Me a Coffee |
-| :---: | :---: | :---: |
-| ![Alipay](./docs/images/donate_alipay.png) | ![WeChat](./docs/images/donate_wechat.png) | ![Coffee](./docs/images/donate_coffee.png) |
-
-## 🚀 Recommended Projects
-
-If you like this project, you might also be interested in:
-
-*   **[Antigravity-Tools-LS](https://github.com/lbjlaq/Antigravity-Tools-LS)**: A Language Server Protocol (LSP) designed for AI protocols, providing you with smarter code completion, diagnostics, and protocol debugging experiences.
+<div align="center">
+<table>
+  <thead>
+    <tr>
+      <th align="center"><strong>BINANCE (USDT - BEP20)</strong></th>
+      <th align="center"><strong>MBBANK</strong></th>
+      <th align="center"><strong>VIETINBANK</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="top">
+        <img src="assets/donate/binance.jpg" width="240" alt="BINANCE (USDT - BEP20)" /><br/><br/>
+        Network: <code>BSC (BNB Smart Chain - BEP20)</code><br/>
+        USDT: <code>0xe8d147045cf0e02ff565efc9f5f6b2322093696c</code>
+      </td>
+      <td align="center" valign="top">
+        <img src="assets/donate/mbbank.jpg" width="240" alt="MBBANK - DOAN MINH QUAN" /><br/><br/>
+        Account Name: <code>DOAN MINH QUAN</code><br/>
+        Account No: <code>333322111</code>
+      </td>
+      <td align="center" valign="top">
+        <img src="assets/donate/vietinbank.jpg" width="240" alt="VIETINBANK - DOAN MINH QUAN" /><br/><br/>
+        Account Name: <code>DOAN MINH QUAN</code><br/>
+        Account No: <code>109882793174</code>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ## 🌟 Detailed Feature Matrix
 
@@ -160,24 +157,24 @@ Automatically detects your OS, architecture, and package manager — one command
 
 **Linux / macOS:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-irm https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/install.ps1 | iex
 ```
 
 > **Supported formats**: Linux (`.deb` / `.rpm` / `.AppImage`) | macOS (`.dmg`) | Windows (NSIS `.exe`)
 >
-> **Advanced usage**: Install a specific version `curl -fsSL https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/install.sh | bash -s -- --version 4.6.8`, dry-run mode `curl -fsSL https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/install.sh | bash -s -- --dry-run`
+> **Advanced usage**: Install a specific version `curl -fsSL https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/install.sh | bash -s -- --version 4.6.8`, dry-run mode `curl -fsSL https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/install.sh | bash -s -- --dry-run`
 
 #### macOS - Homebrew
 If you have [Homebrew](https://brew.sh/) installed, you can also install via:
 
 ```bash
 # 1. Tap the repository
-brew tap lbjlaq/antigravity-manager https://github.com/lbjlaq/Antigravity-Manager
+brew tap azmedia2006/antigravity-manager-v2 https://github.com/azmedia2006/Antigravity-Manager-V2
 
 # 2. Install the app
 brew install --cask antigravity-tools
@@ -188,12 +185,12 @@ You can choose to install via the one-click script or Homebrew:
 
 **Option 1: One-click script (Recommended)**
 ```bash
-curl -sSL https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/deploy/arch/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/deploy/arch/install.sh | bash
 ```
 
 **Option 2: via Homebrew** (If you have [Linuxbrew](https://sh.brew.sh/) installed)
 ```bash
-brew tap lbjlaq/antigravity-manager https://github.com/lbjlaq/Antigravity-Manager
+brew tap azmedia2006/antigravity-manager-v2 https://github.com/azmedia2006/Antigravity-Manager-V2
 brew install --cask antigravity-tools
 ```
 
@@ -201,7 +198,7 @@ brew install --cask antigravity-tools
 The AppImage will be automatically symlinked to your binary path with executable permissions.
 
 ### Option B: Manual Download
-Download from [GitHub Releases](https://github.com/lbjlaq/Antigravity-Manager/releases):
+Download from [GitHub Releases](https://github.com/azmedia2006/Antigravity-Manager-V2/releases):
 *   **macOS**: `.dmg` (Universal, Apple Silicon & Intel)
 *   **Windows**: `.msi` or portable `.zip`
 *   **Linux**: `.deb` or `AppImage`
@@ -220,7 +217,7 @@ docker run -d --name antigravity-manager \
   -e WEB_PASSWORD=your-login-password \
   -e ABV_MAX_BODY_SIZE=104857600 \
   -v ~/.antigravity_tools:/root/.antigravity_tools \
-  lbjlaq/antigravity-manager:latest
+  azmedia2006/antigravity-manager-v2:latest
 
 # Forgot keys? Run `docker logs antigravity-manager` or `grep -E '"api_key"|"admin_password"' ~/.antigravity_tools/gui_config.json`
 ```
@@ -230,7 +227,7 @@ For Android users and lightweight self-hosting (e.g. running alongside SillyTave
 
 ```bash
 # One-line installer for Termux ($PREFIX/bin/antigravity-server)
-curl -sSL https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/scripts/install-termux.sh | bash
+curl -sSL https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/scripts/install-termux.sh | bash
 
 # Run mode 1: Standard server (allows browser access to Web UI for dashboard management)
 antigravity-server
@@ -245,12 +242,12 @@ For dedicated servers, each release publishes standalone headless archives conta
 
 ```bash
 # Linux (x86_64 / aarch64 auto-detected)
-curl -fsSL https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/scripts/install-headless.sh | bash
+curl -fsSL https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/scripts/install-headless.sh | bash
 ```
 
 ```powershell
 # Windows x64 (PowerShell)
-irm https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/scripts/install-headless.ps1 | iex
+irm https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/scripts/install-headless.ps1 | iex
 ```
 
 #### Installer parameters
@@ -262,7 +259,7 @@ irm https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/scripts/in
 | `INSTALL_DIR` | **Installation directory** where `antigravity-server` and `dist/` are placed | `$HOME/.local/antigravity-server` |
 | `VERSION` | Release version to install (e.g. `5.0.4`, with or without `v`) | latest release |
 | `DRY_RUN` | Set to `1` to print actions without executing | `0` |
-| `REPO` | Source repository (override for forks) | `lbjlaq/Antigravity-Manager` |
+| `REPO` | Source repository (override for forks) | `azmedia2006/Antigravity-Manager-V2` |
 | `GITHUB_MIRROR` | Download proxy prefix, e.g. `https://gh-proxy.org/` | direct GitHub |
 | `ASSET_DIR` | Local asset directory for offline testing (skips download) | unset |
 
@@ -271,7 +268,7 @@ irm https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/scripts/in
 Example — custom install path and a specific version:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/scripts/install-headless.sh \
+curl -fsSL https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/scripts/install-headless.sh \
   | INSTALL_DIR=/opt/antigravity-server VERSION=5.0.4 bash
 ```
 
@@ -282,14 +279,14 @@ curl -fsSL https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/scr
 | `-InstallDir` | **Installation directory** where `antigravity-server.exe` and `dist\` are placed | `$env:LOCALAPPDATA\AntigravityServer` |
 | `-Version` | Release version to install (e.g. `5.0.4`) | latest release |
 | `-DryRun` | Print actions without executing | off |
-| `-Repo` | Source repository (override for forks) | `lbjlaq/Antigravity-Manager` |
+| `-Repo` | Source repository (override for forks) | `azmedia2006/Antigravity-Manager-V2` |
 | `-GithubMirror` | Download proxy prefix, e.g. `https://gh-proxy.org/` | direct GitHub |
 | `-AssetDir` | Local asset directory for offline testing | unset |
 
 The `irm ... | iex` pipe form cannot pass parameters. To specify a version or install path, invoke the script as a scriptblock:
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/lbjlaq/Antigravity-Manager/main/scripts/install-headless.ps1))) -InstallDir "$env:LOCALAPPDATA\AntigravityServer" -Version 5.0.4
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/azmedia2006/Antigravity-Manager-V2/main/scripts/install-headless.ps1))) -InstallDir "$env:LOCALAPPDATA\AntigravityServer" -Version 5.0.4
 ```
 
 Both installers place the binary and `dist/` as siblings under the install directory. The layout is:
@@ -320,7 +317,7 @@ ABV_API_KEY='your-key' ./antigravity-server -p 8045
 > To test the latest Beta pre-release features, specify the corresponding Beta version tag (pre-releases are published independently and will never overwrite the `latest` stable tag):
 > ```bash
 > # Pull a specific Beta pre-release version (check Docker Hub for all tags)
-> docker pull lbjlaq/antigravity-manager:v4.8.2-beta.0
+> docker pull azmedia2006/antigravity-manager-v2:v4.8.2-beta.0
 > 
 > # Run Beta container
 > docker run -d --name antigravity-manager-beta \
@@ -329,9 +326,9 @@ ABV_API_KEY='your-key' ./antigravity-server -p 8045
 >   -e WEB_PASSWORD=your-login-password \
 >   -e ABV_MAX_BODY_SIZE=104857600 \
 >   -v ~/.antigravity_tools:/root/.antigravity_tools \
->   lbjlaq/antigravity-manager:v4.8.2-beta.0
+>   azmedia2006/antigravity-manager-v2:v4.8.2-beta.0
 > ```
-> View all published Beta tags on [Docker Hub Tags](https://hub.docker.com/r/lbjlaq/antigravity-manager/tags). If you wish to run the unreleased bleeding-edge `beta` branch directly, build locally: `docker build -t lbjlaq/antigravity-manager:beta -f docker/Dockerfile .`.
+> View all published releases on [GitHub Releases](https://github.com/azmedia2006/Antigravity-Manager-V2/releases). If you wish to run the unreleased bleeding-edge `beta` branch directly, build locally: `docker build -t azmedia2006/antigravity-manager-v2:beta -f docker/Dockerfile .`.
 
 #### 🔐 Authentication Scenarios
 *   **Scenario A: Only `API_KEY` is set**
@@ -408,9 +405,9 @@ env WEBKIT_DISABLE_DMABUF_RENDERER=1 ANTIGRAVITY_FORCE_WAYLAND=1 antigravity-too
 
 Accounts that share one exit IP, or log in from datacenter IPs, are easier to link together and flag. Antigravity Tools can pin every account to its own proxy in **Settings → Proxy Settings → Proxy Pool**.
 
-1. **Get one proxy per account.** Recommended partner: [ProxyLane](https://proxylane.dev/go/ag-docs) (promo code `ANTIGRAVITY20`, 20% off).
-   - **Static residential (ISP) IP**: the same home IP for the whole rental term, best for long-lived accounts. One IP per account, from $4.90/month, unlimited traffic.
-   - **Rotating residential**: paid per GB; give each account its own sticky session (up to 72 h, a replacement IP stays in the same city).
+1. **Prepare one proxy per account.**
+   - **Static residential (ISP) IP**: keeps the same residential IP for long-lived accounts (one IP per account).
+   - **Rotating residential**: sticky session per account so replacement IPs remain in the same region.
 2. **Import.** Click **Import** and paste one proxy per line. Supported formats:
 
    ```text
@@ -419,18 +416,18 @@ Accounts that share one exit IP, or log in from datacenter IPs, are easier to li
    203.0.113.12:8080:user:pass
    ```
 
-   `host:port:user:pass` lines (the ProxyLane static IP export format) are imported as `http://`. A rotating residential session per account looks like:
+   `host:port:user:pass` lines are imported as `http://`. A rotating residential session per account looks like:
 
    ```text
-   http://USER_c_US_city_Chicago_s_acc01_ttl_72h:PASS@us.gw.proxylane.dev:10000
-   http://USER_c_US_city_Chicago_s_acc02_ttl_72h:PASS@us.gw.proxylane.dev:10000
+   http://user_session_acc01:pass@proxy.example.com:10000
+   http://user_session_acc02:pass@proxy.example.com:10000
    ```
 
 3. **One IP, one account.** Edit each proxy and set **Max Accounts** to `1`, then open **Bindings** (🔗) and bind each account to its proxy. Bindings are saved in `proxy_pool.account_bindings` and survive restarts.
 4. **Enable and test.** Turn on the Proxy Pool switch and click **Test All**; healthy proxies show their latency.
 
 ### How to use with JeikCode? (Recommended)
-[JeikCode](https://github.com/jeikl/JeikCode) is a modern terminal AI Coding Agent crafted by the core maintainer of this project, featuring native deep integration with Antigravity-Manager, delivering **95%+ KV-Cache hit rate** and seamless reasoning level control.
+[JeikCode](./docs/jeikcode_integration.md) is a modern terminal AI Coding Agent featuring native deep integration with Antigravity-Manager, delivering **95%+ KV-Cache hit rate** and seamless reasoning level control.
 1. **One-Click Sync via GUI (Recommended)**:
    - Launch Antigravity-Manager and ensure the **API Proxy** service is running.
    - Switch to the **`>_ Agent Tools One-Click Configuration`** tab.
@@ -657,60 +654,6 @@ In clients that support OpenAI protocol (e.g., Cherry Studio), you can configure
 
 👉 **[View Full Changelog → CHANGELOG_EN.md](CHANGELOG_EN.md)**
 
-<details>
-<summary><b>👥 Contributors - Click to expand</b></summary>
-
-<a href="https://github.com/lbjlaq"><img src="https://github.com/lbjlaq.png" width="50px" style="border-radius: 50%;" alt="lbjlaq"/></a>
-<a href="https://github.com/jeikl"><img src="https://github.com/jeikl.png" width="50px" style="border-radius: 50%;" alt="jeikl"/></a>
-<a href="https://github.com/cubelikeplayDaniel"><img src="https://github.com/cubelikeplayDaniel.png" width="50px" style="border-radius: 50%;" alt="cubelikeplayDaniel"/></a>
-<a href="https://github.com/diannaaav"><img src="https://github.com/diannaaav.png" width="50px" style="border-radius: 50%;" alt="diannaaav"/></a>
-<a href="https://github.com/XinXin622"><img src="https://github.com/XinXin622.png" width="50px" style="border-radius: 50%;" alt="XinXin622"/></a>
-<a href="https://github.com/llsenyue"><img src="https://github.com/llsenyue.png" width="50px" style="border-radius: 50%;" alt="llsenyue"/></a>
-<a href="https://github.com/salacoste"><img src="https://github.com/salacoste.png" width="50px" style="border-radius: 50%;" alt="salacoste"/></a>
-<a href="https://github.com/84hero"><img src="https://github.com/84hero.png" width="50px" style="border-radius: 50%;" alt="84hero"/></a>
-<a href="https://github.com/karasungur"><img src="https://github.com/karasungur.png" width="50px" style="border-radius: 50%;" alt="karasungur"/></a>
-<a href="https://github.com/marovole"><img src="https://github.com/marovole.png" width="50px" style="border-radius: 50%;" alt="marovole"/></a>
-<a href="https://github.com/wanglei8888"><img src="https://github.com/wanglei8888.png" width="50px" style="border-radius: 50%;" alt="wanglei8888"/></a>
-<a href="https://github.com/yinjianhong22-design"><img src="https://github.com/yinjianhong22-design.png" width="50px" style="border-radius: 50%;" alt="yinjianhong22-design"/></a>
-<a href="https://github.com/Mag1cFall"><img src="https://github.com/Mag1cFall.png" width="50px" style="border-radius: 50%;" alt="Mag1cFall"/></a>
-<a href="https://github.com/AmbitionsXXXV"><img src="https://github.com/AmbitionsXXXV.png" width="50px" style="border-radius: 50%;" alt="AmbitionsXXXV"/></a>
-<a href="https://github.com/fishheadwithchili"><img src="https://github.com/fishheadwithchili.png" width="50px" style="border-radius: 50%;" alt="fishheadwithchili"/></a>
-<a href="https://github.com/ThanhNguyxn"><img src="https://github.com/ThanhNguyxn.png" width="50px" style="border-radius: 50%;" alt="ThanhNguyxn"/></a>
-<a href="https://github.com/Stranmor"><img src="https://github.com/Stranmor.png" width="50px" style="border-radius: 50%;" alt="Stranmor"/></a>
-<a href="https://github.com/Jint8888"><img src="https://github.com/Jint8888.png" width="50px" style="border-radius: 50%;" alt="Jint8888"/></a>
-<a href="https://github.com/0-don"><img src="https://github.com/0-don.png" width="50px" style="border-radius: 50%;" alt="0-don"/></a>
-<a href="https://github.com/dlukt"><img src="https://github.com/dlukt.png" width="50px" style="border-radius: 50%;" alt="dlukt"/></a>
-<a href="https://github.com/Silviovespoli"><img src="https://github.com/Silviovespoli.png" width="50px" style="border-radius: 50%;" alt="Silviovespoli"/></a>
-<a href="https://github.com/i-smile"><img src="https://github.com/i-smile.png" width="50px" style="border-radius: 50%;" alt="i-smile"/></a>
-<a href="https://github.com/jalen0x"><img src="https://github.com/jalen0x.png" width="50px" style="border-radius: 50%;" alt="jalen0x"/></a>
-<a href="https://linux.do/u/wendavid"><img src="https://linux.do/user_avatar/linux.do/wendavid/48/122218_2.png" width="50px" style="border-radius: 50%;" alt="wendavid"/></a>
-<a href="https://github.com/byte-sunlight"><img src="https://github.com/byte-sunlight.png" width="50px" style="border-radius: 50%;" alt="byte-sunlight"/></a>
-<a href="https://github.com/jlcodes99"><img src="https://github.com/jlcodes99.png" width="50px" style="border-radius: 50%;" alt="jlcodes99"/></a>
-<a href="https://github.com/Vucius"><img src="https://github.com/Vucius.png" width="50px" style="border-radius: 50%;" alt="Vucius"/></a>
-<a href="https://github.com/Koshikai"><img src="https://github.com/Koshikai.png" width="50px" style="border-radius: 50%;" alt="Koshikai"/></a>
-<a href="https://github.com/hakanyalitekin"><img src="https://github.com/hakanyalitekin.png" width="50px" style="border-radius: 50%;" alt="hakanyalitekin"/></a>
-<a href="https://github.com/Gok-tug"><img src="https://github.com/Gok-tug.png" width="50px" style="border-radius: 50%;" alt="Gok-tug"/></a>
-<a href="https://github.com/johngbl"><img src="https://github.com/johngbl.png" width="50px" style="border-radius: 50%;" alt="johngbl"/></a>
-
-Special thanks to all developers who have contributed to this project.
-
-</details>
-
-<details>
-<summary><b>🤝 Special Thanks - Click to expand</b></summary>
-
-This project has referenced or learned from the ideas or code of the following excellent open-source projects during its development (in no particular order):
-
-*   [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)
-*   [Practical-Guide-to-Context-Engineering](https://github.com/WakeUp-Jin/Practical-Guide-to-Context-Engineering)
-*   [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
-*   [OmniRoute](https://github.com/diegosouzapw/OmniRoute)
-*   [antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy)
-*   [aistudio-gemini-proxy](https://github.com/zhongruichen/aistudio-gemini-proxy)
-*   [gcli2api](https://github.com/su-kaka/gcli2api)
-*   [agent-vibes](https://github.com/funny-vibes/agent-vibes)
-
-</details>
 
 *   **License**: **CC BY-NC-SA 4.0**. Strictly for non-commercial use.
 *   **Security**: All account data is encrypted and stored locally in a SQLite database. Data never leaves your device unless sync is enabled.
